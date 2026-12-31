@@ -19,7 +19,7 @@ Knock an enemy down and leave them alive. Sometimes they get back up later as a 
 
 ## Install
 
-Download `vise-nemesis-v1.0.zip` from [Releases](https://github.com/5TXdYWK/vise-nemesis/releases/latest) and extract it into your VISE `plugins` folder. For the Kelvaroq setup that is:
+Download `vise-nemesis-v1.0.1.zip` from [Releases](https://github.com/5TXdYWK/vise-nemesis/releases/latest) and extract it into your VISE `plugins` folder. For the Kelvaroq setup that is:
 
 `C:\Vidya\Kelvaroq\vise-kelvaroq\plugins\`
 
